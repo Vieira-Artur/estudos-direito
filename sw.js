@@ -1,4 +1,4 @@
-const CACHE = 'estudos-direito-20261127'
+const CACHE = 'estudos-direito-20261207'
 const STATIC = [
   './',
   './index.html',

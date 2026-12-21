@@ -1,5 +1,5 @@
 {
-  "ultima_edicao_processada": 913,
+  "ultima_edicao_processada": 914,
   "edicoes": {
     "885": {
       "data": "22 de abril de 2026",
@@ -145,7 +145,12 @@
       "data": "Data não identificada",
       "qtd_enunciados": 0,
       "arquivo": "informativo-0913.html"
+    },
+    "914": {
+      "data": "Data não identificada",
+      "qtd_enunciados": 1,
+      "arquivo": "informativo-0914.html"
     }
   },
-  "atualizado_em": "2026-12-10T09:00:23+00:00"
+  "atualizado_em": "2026-12-21T19:16:07+00:00"
 }
